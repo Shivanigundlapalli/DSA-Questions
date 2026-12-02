@@ -7,17 +7,20 @@ public:
             if(nums[i]<mn){
                 mn=nums[i];
             }
+        }
+         for(int i=1;i<nums.size();i++){
             if(nums[i]>mx){
                 mx=nums[i];
             }
-        }
+        } 
         int a=mn; 
-        int b=mx; 
+        int b=mx;
         while(b!=0){
             int rem=a%b; 
             a=b; 
             b=rem;
         }
         return a;
+
     }
 };
